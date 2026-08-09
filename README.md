@@ -1,7 +1,5 @@
 # ⚡ DevSpeed & Time Estimator
 
-![DevSpeed Banner](https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=1200&auto=format&fit=crop&q=80)
-
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
@@ -45,14 +43,7 @@ The calculator standardizes all inputs before deriving the total time:
 * **HTML5** – Semantic markup and dynamic forms.
 * **CSS3** – Modern layout & sleek styling.
 * **JavaScript (ES6+)** – Real-time DOM manipulation & mathematical computations.
-
----
-
-## 🖥️ Live Demo
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://your-project-name.vercel.app)
-
----
+  
 
 ## 🚀 Getting Started
 
