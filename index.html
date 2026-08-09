@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>DevSpeed & Time Estimator</title>
+</head>
+<body>
+    <div class="contanier">
+        <select id="select1">
+            <option value="" disabled selected hidden>Choose the unit (GB / MB)</option>
+            <option value="GB">Gigabyte (GB)</option>
+            <option value="MB">Megabyte (MB)</option>
+        </select>
+        <select id="select2">
+            <option value="" disabled selected hidden>Select speed unit (MB/s or Mbps)</option>
+            <option value="MBs">MB/s (Actual Download)</option>
+            <option value="Mbps">Mbps (ISP Speed)</option>
+        </select>
+        <button id="btn0">Go to Account Menu</button>
+        <h4 id="h4"></h4>
+        <input type="number" id="inp1" placeholder="Enter file size">
+        <input type="text" id="inp2" placeholder="Enter internet speed">
+        <button id="btn">Account</button>
+        <h3 id="h3"></h3>
+        <span id="span1"></span>
+        <button id="btn3">Clear Result</button>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
